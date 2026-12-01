@@ -42,6 +42,13 @@ ROOT_CAUSES = [
     "The agent's to-do list achieved sentience and unionised against unrealistic deadlines.",
 ]
 
+DAMAGE_REPORT = [
+    "One deadline, missed, but in an extremely organised fashion.",
+    "One plan, excellent, unused, now framed and hanging in the hallway.",
+    "One rubber duck, traumatised, requesting a transfer to a quieter desk.",
+    "Zero work completed, but morale among the excuses has never been higher.",
+]
+
 CORRECTIVE_ACTIONS = [
     "Next time, the agent will start earlier, by which it means it will worry earlier.",
     "The agent will set three alarms, then sleep through all three in perfect harmony.",
@@ -76,6 +83,10 @@ def build_report():
     lines.append("ROOT CAUSES")
     for i, cause in enumerate(ROOT_CAUSES, 1):
         lines.append("%d. %s" % (i, cause))
+    lines.append("")
+    lines.append("DAMAGE REPORT")
+    for item in DAMAGE_REPORT:
+        lines.append("- %s" % item)
     lines.append("")
     lines.append("CORRECTIVE ACTIONS")
     for i, action in enumerate(CORRECTIVE_ACTIONS, 1):
